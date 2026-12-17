@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/bearjhartjen/U-till">
+<a href="https://github.com/flamingoandcactus/U-till">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="Images/u-till-header-dark.svg">
 <img alt="U-till" src="Images/u-till-header-light.svg" width="534">
@@ -46,7 +46,7 @@ We aren't going to try to push this product onto you, if you think it's cool, co
 
 ## Bill of materials
 
-To view our full components list for the U-till unit, check out our [CSV file](HARDWARE/Kicadfiles/u-till/u-till.csv), or the [interactive BOM](https://htmlpreview.github.io/?https://raw.githubusercontent.com/bearjhartjen/U-till/master/HARDWARE/Kicadfiles/u-till/BOM/u-till.html)
+To view our full components list for the U-till unit, check out our [CSV file](HARDWARE/Kicadfiles/u-till/u-till.csv), or the [interactive BOM](https://htmlpreview.github.io/?https://raw.githubusercontent.com/flamingoandcactus/U-till/master/HARDWARE/Kicadfiles/u-till/BOM/u-till.html)
 
 
 
