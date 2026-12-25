@@ -113,7 +113,10 @@ def run_render(
     if rotate:
         cmd += ["--rotate", rotate]
 
-    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=900)
+    # An AppImage parent (e.g. SourceGit) exports APPDIR/APPIMAGE; KiCad
+    # then looks for its kiface libraries under that mount and fails.
+    env = {k: v for k, v in os.environ.items() if k not in ("APPDIR", "APPIMAGE")}
+    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=900, env=env)
     if proc.returncode != 0 or not out.exists():
         sys.stderr.write(
             "render_3d: kicad-cli failed\n"
